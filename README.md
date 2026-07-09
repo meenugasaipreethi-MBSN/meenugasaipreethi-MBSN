@@ -35,35 +35,52 @@ Passionate about building scalable web applications, solving real-world problems
 
 ## 🔐 Quantum Secure Payment System
 
-A secure payment system exploring **Quantum Key Distribution (BB84)** principles for secure transaction simulation.
+**Description**
 
-**Tech Stack:** Python, Django, Streamlit
+Developed a secure payment system prototype exploring Quantum Key Distribution (BB84) concepts for secure transaction simulation.
+
+**Key Features**
+- Secure transaction simulation
+- Quantum key generation
+- User authentication
+- Transaction history
+
+**Tech Stack**
+Python • Django • Streamlit
 
 ---
 
 ## 🎓 Django Student Management System
 
-A complete student management system with:
+**Description**
 
-- Authentication
-- Student Record Management
+Developed a Django-based web application for managing student records with secure authentication and complete CRUD functionality.
+
+**Key Features**
+- User Authentication
+- Student Management
 - CRUD Operations
 - Search Functionality
 
-**Tech Stack:** Django, Python, SQLite
+**Tech Stack**
+Python • Django • SQLite
 
 ---
 
 ## 🌐 Personal Portfolio Website
 
-A responsive portfolio website showcasing:
+**Description**
 
-- Skills
-- Projects
-- Resume
-- Contact Information
+Designed and developed a responsive portfolio website to showcase my projects, skills, and achievements.
 
-**Tech Stack:** HTML, CSS, JavaScript
+**Key Features**
+- Responsive Design
+- Projects Showcase
+- Skills Section
+- Contact Section
+
+**Tech Stack**
+HTML • CSS • JavaScript
 
 ---
 
