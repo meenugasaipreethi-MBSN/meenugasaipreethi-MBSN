@@ -1,20 +1,10 @@
-# Hi there, I'm Sai Preethi 👋
+# Hi there, I'm Meenuga Sai Preethi 👋
 
 <h3 align="center">Python Full Stack Developer | Django | JavaScript | SQL</h3>
 
 <p align="center">
 Passionate about building scalable web applications, solving real-world problems, and continuously improving my software development skills.
 </p>
-
-<p align="center">
-  <a href="www.linkedin.com/in/meenuga-sai-preethi-111bb5306">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" />
-  </a>
-  <a href="mailto:meenugasaipreethi@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?logo=gmail" />
-  </a>
-</p>
-
 ---
 
 # 👨‍💻 About Me
@@ -28,36 +18,16 @@ Passionate about building scalable web applications, solving real-world problems
 
 ---
 
-# 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-### Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
-
-### Frontend
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-
-### Backend
-
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/DRF-FF1709?logo=django&logoColor=white)
-
-### Database
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
+| Domain | Skills |
+|--------|--------|
+| 💻 **Programming** | Python • JavaScript • SQL |
+| 🌐 **Frontend Development** | HTML5 • CSS3 • JavaScript |
+| ⚙️ **Backend Development** | Django • Django REST Framework |
+| 🗄️ **Databases** | MySQL |
+| 🔧 **Developer Tools** | Git • GitHub • VS Code • Postman |
+| 📖 **Currently Learning** | React • REST APIs • Data Structures & Algorithms |
 
 ---
 
