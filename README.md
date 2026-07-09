@@ -1,97 +1,176 @@
-## Hi there 👋
+# Hi there, I'm Sai Preethi 👋
 
-<!--
-**meenugasaipreethi-MBSN/meenugasaipreethi-MBSN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Python Full Stack Developer | Django | JavaScript | SQL</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+Passionate about building scalable web applications, solving real-world problems, and continuously improving my software development skills.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-# Hi, I'm Meenuga Sai Preethi 👋
-
-## Python Full Stack Developer
-
-I'm a B.Tech Computer Science graduate passionate about building scalable web applications and continuously improving my problem-solving skills. I enjoy developing real-world projects, learning modern technologies, and writing clean, maintainable code.
+<p align="center">
+  <a href="www.linkedin.com/in/meenuga-sai-preethi-111bb5306">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin" />
+  </a>
+  <a href="mailto:meenugasaipreethi@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?logo=gmail" />
+  </a>
+</p>
 
 ---
 
-## 🎓 About Me
+# 👨‍💻 About Me
 
 - 🎓 B.Tech in Computer Science & Engineering
 - 🏆 University Topper
-- 🌱 Currently learning React and Data Structures & Algorithms
-- 💻 Interested in Full Stack Development
-- 🚀 Open to Software Development Opportunities
+- 💻 Python Full Stack Developer
+- 🌱 Currently learning **React**, **REST APIs**, and **Data Structures & Algorithms**
+- 🚀 Interested in Backend & Full Stack Development
+- 📌 Open to Software Development Opportunities
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Tech Stack
 
-**Languages**
-- Python
-- JavaScript
-- SQL
+### Languages
 
-**Frontend**
-- HTML
-- CSS
-- JavaScript
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
 
-**Backend**
-- Django
-- Django REST Framework
+### Frontend
 
-**Database**
-- MySQL
-- SQLite
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
-**Tools**
-- Git
-- GitHub
-- VS Code
-- Postman
+### Backend
 
----
+![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
+![Django REST Framework](https://img.shields.io/badge/DRF-FF1709?logo=django&logoColor=white)
 
-## 🚀 Featured Projects
+### Database
 
-### Quantum Secure Payment System
-Explored secure digital payment concepts using Quantum Key Distribution (BB84) principles with a focus on secure transaction simulation.
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 
-### Student Management System
-Developed a Django-based web application with authentication, student record management, and complete CRUD operations.
+### Tools
 
-### Personal Portfolio Website
-Designed and developed a responsive portfolio website to showcase projects, technical skills, and achievements.
-
-### Smart Task Manager
-Built a task management application featuring user authentication, task prioritization, and CRUD functionality.
-
-### Mini E-Commerce Application
-Implemented product catalog, shopping cart, and order management using Django.
-
-### Blog Platform
-Developed a dynamic blogging platform with user authentication, post management, and commenting features.
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
 
 ---
 
-## 📚 Currently Learning
+# 🚀 Featured Projects
 
-- React
-- REST APIs
-- Advanced Django
-- Data Structures & Algorithms
+## 🔐 Quantum Secure Payment System
+
+A secure payment system exploring **Quantum Key Distribution (BB84)** principles for secure transaction simulation.
+
+**Tech Stack:** Python, Django, Streamlit
 
 ---
 
-## 📫 Connect With Me
+## 🎓 Django Student Management System
 
-LinkedIn:www.linkedin.com/in/meenuga-sai-preethi-111bb5306
-Email:meenugasaipreethi@gmail.com
+A complete student management system with:
+
+- Authentication
+- Student Record Management
+- CRUD Operations
+- Search Functionality
+
+**Tech Stack:** Django, Python, SQLite
+
+---
+
+## 🌐 Personal Portfolio Website
+
+A responsive portfolio website showcasing:
+
+- Skills
+- Projects
+- Resume
+- Contact Information
+
+**Tech Stack:** HTML, CSS, JavaScript
+
+---
+
+## ✅ Smart Task Manager
+
+Task management application with:
+
+- User Authentication
+- Task Prioritization
+- CRUD Operations
+- Dashboard
+
+**Tech Stack:** Django, Python
+
+---
+
+## 🛒 Mini E-Commerce Application
+
+An e-commerce application featuring:
+
+- Product Catalog
+- Shopping Cart
+- Order Management
+- Authentication
+
+**Tech Stack:** Django, Python
+
+---
+
+## 📝 Blog Platform
+
+A blogging platform supporting:
+
+- User Authentication
+- Blog Creation
+- Comments
+- CRUD Operations
+
+**Tech Stack:** Django
+
+---
+
+# 📚 Currently Learning
+
+- ⚛️ React
+- 🔗 REST APIs
+- 🧠 Data Structures & Algorithms
+- ☁️ Deployment
+
+---
+
+# 🏆 Achievements
+
+- 🏅 University Topper
+- 🎖️ NCC Junior Under Officer (JUO)
+- 🎖️ NCC 'B' Certificate
+- 🎖️ NCC 'C' Certificate
+
+---
+
+# 📈 Goals for 2026
+
+- ✅ Master React
+- ✅ Build Production-Level Django Applications
+- ✅ Strengthen DSA & Problem Solving
+- ✅ Contribute to Open Source
+- ✅ Secure a Software Developer Role
+
+---
+
+# 📫 Connect With Me
+
+- 💼 LinkedIn: www.linkedin.com/in/meenuga-sai-preethi-111bb5306
+- 📧 Email: meenugasaipreethi@gmail.com
+
+---
+
+<p align="center">
+⭐ Thank you for visiting my GitHub profile! ⭐
+</p>
