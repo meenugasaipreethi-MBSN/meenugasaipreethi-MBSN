@@ -1,163 +1,184 @@
-# Hi there, I'm Meenuga Sai Preethi 👋
+# 👋 Hi, I'm **Meenuga Sai Preethi**
 
-<h3 align="center">Python Full Stack Developer | Django | JavaScript | SQL</h3>
+<h3 align="center">Python Full Stack Developer | Django | React | REST APIs</h3>
 
 <p align="center">
-Passionate about building scalable web applications, solving real-world problems, and continuously improving my software development skills.
+I enjoy building scalable full-stack web applications that solve real-world problems. I have experience developing secure REST APIs, responsive user interfaces, and deploying production-ready applications using modern technologies.
 </p>
----
-
-# 👨‍💻 About Me
-
-- 🎓 B.Tech in Computer Science & Engineering
-- 🏆 University Topper
-- 💻 Python Full Stack Developer
-- 🌱 Currently learning **React**, **REST APIs**, and **Data Structures & Algorithms**
-- 🚀 Interested in Backend & Full Stack Development
-- 📌 Open to Software Development Opportunities
 
 ---
 
-## 🛠️ Tech Stack
+# 🚀 About Me
 
-| Domain | Skills |
-|--------|--------|
-| 💻 **Programming** | Python • JavaScript • SQL |
-| 🌐 **Frontend Development** | HTML5 • CSS3 • JavaScript |
-| ⚙️ **Backend Development** | Django • Django REST Framework |
-| 🗄️ **Databases** | MySQL |
-| 🔧 **Developer Tools** | Git • GitHub • VS Code • Postman |
-| 📖 **Currently Learning** | React • REST APIs • Data Structures & Algorithms |
+* 🎓 B.Tech in Computer Science & Engineering
+* 💻 Python Full Stack Developer
+* 🌱 Currently improving my skills in **React, Data Structures & Algorithms, and System Design**
+* 🔍 Interested in Frontend Engineering and Full Stack Development
+* 🤝 Open to Software Developer & Full Stack Developer opportunities
 
 ---
 
-# 🚀 Featured Projects
+# 🛠 Tech Stack
+
+### Languages
+
+* Python
+* JavaScript
+* SQL
+* HTML5
+* CSS3
+
+### Frontend
+
+* React
+* Vite
+* Tailwind CSS
+* Axios
+
+### Backend
+
+* Django
+* Django REST Framework
+* JWT Authentication
+
+### Database
+
+* MySQL
+* SQLite
+
+### Tools
+
+* Git
+* GitHub
+* VS Code
+* Postman
+
+### Deployment
+
+* Vercel
+* Render
+
+---
+
+# 🌟 Featured Projects
+
+## 🚀 InterviewIQ 
+
+An AI-powered interview preparation platform designed to help users improve their resumes and practice technical interviews.
+
+### Features
+
+* 🔐 JWT Authentication
+* 📄 Resume Upload
+* 🤖 Resume Analysis
+* 🎤 Mock Interview
+* 📊 Dashboard
+* 👤 User Profile
+* 🔒 Protected Routes
+* ☁️ Production Deployment
+
+### Tech Stack
+
+React • Django • Django REST Framework • JWT • SQLite • Tailwind CSS • Axios • Vercel • Render
+
+🔗 GitHub Repository:
+(https://github.com/meenugasaipreethi-MBSN/InterviewIQ.git)
+
+🌐 Live Demo:
+(https://interview-iq-lex6.vercel.app/)
+
+---
 
 ## 🔐 Quantum Secure Payment System
 
-**Description**
+A secure payment system prototype exploring Quantum Key Distribution (BB84) concepts for secure transaction simulation.
 
-Developed a secure payment system prototype exploring Quantum Key Distribution (BB84) concepts for secure transaction simulation.
+### Highlights
 
-**Key Features**
-- Secure transaction simulation
-- Quantum key generation
-- User authentication
-- Transaction history
+* Secure transaction workflow
+* Quantum key generation simulation
+* User authentication
+* Transaction history
 
 **Tech Stack**
+
 Python • Django • Streamlit
 
----
+🔗 GitHub Repository:
+(https://github.com/meenugasaipreethi-MBSN/Quantum-Secure-Payment-App.git)
 
-## 🎓 Django Student Management System
-
-**Description**
-
-Developed a Django-based web application for managing student records with secure authentication and complete CRUD functionality.
-
-**Key Features**
-- User Authentication
-- Student Management
-- CRUD Operations
-- Search Functionality
-
-**Tech Stack**
-Python • Django • SQLite
+🌐 Live Demo:
+(https://quantum-secure-payment-app.vercel.app/)
 
 ---
 
 ## 🌐 Personal Portfolio Website
 
-**Description**
-
-Designed and developed a responsive portfolio website to showcase my projects, skills, and achievements.
-
-**Key Features**
-- Responsive Design
-- Projects Showcase
-- Skills Section
-- Contact Section
+A responsive portfolio website showcasing my projects, technical skills, and achievements.
 
 **Tech Stack**
+
 HTML • CSS • JavaScript
 
----
+🔗 GitHub Repository:
+(https://github.com/meenugasaipreethi-MBSN/Quantum-Secure-Payment-App.git)
 
-## ✅ Smart Task Manager
-
-Task management application with:
-
-- User Authentication
-- Task Prioritization
-- CRUD Operations
-- Dashboard
-
-**Tech Stack:** Django, Python
-
----
-
-## 🛒 Mini E-Commerce Application
-
-An e-commerce application featuring:
-
-- Product Catalog
-- Shopping Cart
-- Order Management
-- Authentication
-
-**Tech Stack:** Django, Python
-
----
-
-## 📝 Blog Platform
-
-A blogging platform supporting:
-
-- User Authentication
-- Blog Creation
-- Comments
-- CRUD Operations
-
-**Tech Stack:** Django
+🌐 Live Demo:
+(https://quantum-secure-payment-app.vercel.app/)
 
 ---
 
 # 📚 Currently Learning
 
-- ⚛️ React
-- 🔗 REST APIs
-- 🧠 Data Structures & Algorithms
-- ☁️ Deployment
+* React
+* Data Structures & Algorithms
+* System Design
+* Cloud Deployment
+* Software Engineering Best Practices
 
 ---
 
 # 🏆 Achievements
 
-- 🏅 University Topper
-- 🎖️ NCC Junior Under Officer (JUO)
-- 🎖️ NCC 'B' Certificate
-- 🎖️ NCC 'C' Certificate
+* 🎖️ NCC Junior Under Officer (JUO)
+* 🎖️ NCC 'B' Certificate
+* 🎖️ NCC 'C' Certificate
 
 ---
 
-# 📈 Goals for 2026
+# 🎯 Career Objective
 
-- ✅ Master React
-- ✅ Build Production-Level Django Applications
-- ✅ Strengthen DSA & Problem Solving
-- ✅ Contribute to Open Source
-- ✅ Secure a Software Developer Role
+To begin my career as a Software Engineer where I can apply my problem-solving abilities, contribute to impactful products, and continue growing as a Full Stack Developer.
+
+---
+
+# 📈 2026 Goals
+
+* Build more production-ready full-stack applications
+* Strengthen Data Structures & Algorithms
+* Contribute to Open Source
+* Learn Cloud Technologies
+* Secure a Software Developer role
 
 ---
 
 # 📫 Connect With Me
 
-- 💼 LinkedIn: www.linkedin.com/in/meenuga-sai-preethi-111bb5306
-- 📧 Email: meenugasaipreethi@gmail.com
+📧 Email
+
+**[meenugasaipreethi@gmail.com](mailto:meenugasaipreethi@gmail.com)**
+
+💼 LinkedIn
+
+https://www.linkedin.com/in/meenuga-sai-preethi-111bb5306
+
+💻 GitHub
+
+https://github.com/meenugasaipreethi-MBSN
 
 ---
 
-<p align="center">
-⭐ Thank you for visiting my GitHub profile! ⭐
-</p>
+⭐ Thanks for visiting my GitHub profile!
+I'm always open to learning, collaborating, and building impactful software.
+
+
