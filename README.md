@@ -121,10 +121,10 @@ A responsive portfolio website showcasing my projects, technical skills, and ach
 HTML • CSS • JavaScript
 
 🔗 GitHub Repository:
-(https://github.com/meenugasaipreethi-MBSN/Quantum-Secure-Payment-App.git)
+(https://github.com/meenugasaipreethi-MBSN/Portfolio.git)
 
 🌐 Live Demo:
-(https://quantum-secure-payment-app.vercel.app/)
+(https://portfolio-xiec.vercel.app/)
 
 ---
 
