@@ -1,184 +1,52 @@
-# 👋 Hi, I'm **Meenuga Sai Preethi**
+# Meenuga Sai Preethi
 
-<h3 align="center">Python Full Stack Developer | Django | React | REST APIs</h3>
+**Python Full-Stack Developer | Founder & Digital Builder | Google DigiPivot '26 Scholar**
 
-<p align="center">
-I enjoy building scalable full-stack web applications that solve real-world problems. I have experience developing secure REST APIs, responsive user interfaces, and deploying production-ready applications using modern technologies.
-</p>
+B.Tech Computer Science & Engineering graduate building scalable Python, Django, and React web platforms alongside Gemini-powered AI workflows. Bridging software engineering, technical SEO, and measurable business growth.
 
 ---
 
-# 🚀 About Me
+## Ventures & Digital Platforms
 
-* 🎓 B.Tech in Computer Science & Engineering
-* 💻 Python Full Stack Developer
-* 🌱 Currently improving my skills in **React, Data Structures & Algorithms, and System Design**
-* 🔍 Interested in Frontend Engineering and Full Stack Development
-* 🤝 Open to Software Developer & Full Stack Developer opportunities
+- **DualDesk Careers** (`dualdeskcareers.blogspot.com`) — Dual-track career intelligence portal covering verified Central & State Government Exam Roadmaps and 2026–2027 IT off-campus hiring guides across India.
+- **Smart AI and Marketing Lab** (`smartaiandmarketinglab.blogspot.com`) — Applied AI and digital growth publication documenting Google DigiPivot 2026 workflows, Gemini prompt engineering templates, and local SEO case studies.
 
 ---
 
-# 🛠 Tech Stack
+## Featured Projects
 
-### Languages
-
-* Python
-* JavaScript
-* SQL
-* HTML5
-* CSS3
-
-### Frontend
-
-* React
-* Vite
-* Tailwind CSS
-* Axios
-
-### Backend
-
-* Django
-* Django REST Framework
-* JWT Authentication
-
-### Database
-
-* MySQL
-* SQLite
-
-### Tools
-
-* Git
-* GitHub
-* VS Code
-* Postman
-
-### Deployment
-
-* Vercel
-* Render
+- **Quantum Secure Payment System** (`Python`, `Django`, `Streamlit`) — Security prototype exploring BB84 Quantum Key Distribution concepts for simulated transaction verification and cryptographic key exchange.
+- **Commercial Web Platforms (Hospitality & Art E-Commerce)** (`React`, `Python`, `Django`, `Responsive UI`, `SEO`) — Custom, responsive business websites for a local restaurant brand and a bespoke painting & art studio featuring product showcases, customer inquiry workflows, and local SEO structure.
 
 ---
 
-# 🌟 Featured Projects
+## Technical Stack
 
-## 🚀 InterviewIQ 
-
-An AI-powered interview preparation platform designed to help users improve their resumes and practice technical interviews.
-
-### Features
-
-* 🔐 JWT Authentication
-* 📄 Resume Upload
-* 🤖 Resume Analysis
-* 🎤 Mock Interview
-* 📊 Dashboard
-* 👤 User Profile
-* 🔒 Protected Routes
-* ☁️ Production Deployment
-
-### Tech Stack
-
-React • Django • Django REST Framework • JWT • SQLite • Tailwind CSS • Axios • Vercel • Render
-
-🔗 GitHub Repository:
-(https://github.com/meenugasaipreethi-MBSN/InterviewIQ.git)
-
-🌐 Live Demo:
-(https://interview-iq-lex6.vercel.app/)
+- **Frontend:** HTML5, CSS3, React, Responsive UI
+- **Backend & APIs:** Python, Django, Django REST Framework, Axios, JWT Authentication, Gemini APIs
+- **Databases:** MySQL, SQLite
+- **Tools & Deployment:** Git, GitHub, VS Code, Postman, Vercel, Render
 
 ---
 
-## 🔐 Quantum Secure Payment System
+## Core Strengths & Achievements
 
-A secure payment system prototype exploring Quantum Key Distribution (BB84) concepts for secure transaction simulation.
-
-### Highlights
-
-* Secure transaction workflow
-* Quantum key generation simulation
-* User authentication
-* Transaction history
-
-**Tech Stack**
-
-Python • Django • Streamlit
-
-🔗 GitHub Repository:
-(https://github.com/meenugasaipreethi-MBSN/Quantum-Secure-Payment-App.git)
-
-🌐 Live Demo:
-(https://quantum-secure-payment-app.vercel.app/)
+- **Education:** B.Tech in Computer Science & Engineering
+- **Programs & Recognition:** Google DigiPivot 2026 Scholar (with Google, IIM Calcutta & Accenture LearnVantage)
+- **Leadership:** National Cadet Corps (NCC) Junior Under Officer (JUO) with **'B'** and **'C'** Certificates
 
 ---
 
-## 🌐 Personal Portfolio Website
+## Featured Writing
 
-A responsive portfolio website showcasing my projects, technical skills, and achievements.
-
-**Tech Stack**
-
-HTML • CSS • JavaScript
-
-🔗 GitHub Repository:
-(https://github.com/meenugasaipreethi-MBSN/Portfolio.git)
-
-🌐 Live Demo:
-(https://portfolio-xiec.vercel.app/)
+- *From Google DigiPivot Module 1 to Building a Live Gemini AI App*
+- *5 Google Gemini Prompt Templates That Save Hours Every Week*
+- *7 Best Free AI Tools for Students, Developers & Marketers*
 
 ---
 
-# 📚 Currently Learning
+## Connect
 
-* React
-* Data Structures & Algorithms
-* System Design
-* Cloud Deployment
-* Software Engineering Best Practices
-
----
-
-# 🏆 Achievements
-
-* 🎖️ NCC Junior Under Officer (JUO)
-* 🎖️ NCC 'B' Certificate
-* 🎖️ NCC 'C' Certificate
-
----
-
-# 🎯 Career Objective
-
-To begin my career as a Software Engineer where I can apply my problem-solving abilities, contribute to impactful products, and continue growing as a Full Stack Developer.
-
----
-
-# 📈 2026 Goals
-
-* Build more production-ready full-stack applications
-* Strengthen Data Structures & Algorithms
-* Contribute to Open Source
-* Learn Cloud Technologies
-* Secure a Software Developer role
-
----
-
-# 📫 Connect With Me
-
-📧 Email
-
-**[meenugasaipreethi@gmail.com](mailto:meenugasaipreethi@gmail.com)**
-
-💼 LinkedIn
-
-https://www.linkedin.com/in/meenuga-sai-preethi-111bb5306
-
-💻 GitHub
-
-https://github.com/meenugasaipreethi-MBSN
-
----
-
-⭐ Thanks for visiting my GitHub profile!
-I'm always open to learning, collaborating, and building impactful software.
-
-
+- **Email:** meenugasaipreethi@gmail.com
+- **LinkedIn:** [linkedin.com/in/meenugasaipreethi-118265306](https://www.linkedin.com/in/meenugasaipreethi-118265306)
+- **GitHub:** [github.com/meenugasaipreethi-MBSN](https://github.com/meenugasaipreethi-MBSN)
